@@ -1,0 +1,9 @@
+# private data: never commit respondent-level survey data
+data/private/
+*.xlsx
+*.xls
+# python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+results_synthetic/

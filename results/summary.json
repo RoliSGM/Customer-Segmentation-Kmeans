@@ -1,0 +1,14 @@
+{
+  "relational_marketing_alpha": 0.748,
+  "service_quality_alpha": 0.856,
+  "full_survey_alpha": 0.83,
+  "n": 1700.0,
+  "k": 2,
+  "segment_sizes": {
+    "0": 966,
+    "1": 734
+  },
+  "silhouette_k2": 0.186,
+  "bootstrap_ari_mean": 0.918,
+  "bootstrap_ari_sd": 0.048
+}

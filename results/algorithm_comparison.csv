@@ -1,0 +1,4 @@
+algorithm,silhouette,ARI vs K-means
+K-means,0.186,1.0
+Gaussian mixture,0.165,0.523
+Ward hierarchical,0.188,0.408
