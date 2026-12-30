@@ -87,7 +87,7 @@ The original survey was answered by customers of a private transport company, so
 
 ## Author
 
-**Rodrigo Sebastián Gil Mosqueira**: Statistical Engineering student (Universidad Nacional de Trujillo, Peru). Contact: rgilm@unitru.edu.pe
+**Rodrigo Sebastián Gil Mosqueira**: Statistical Engineering student (Universidad Nacional de Trujillo, Peru). Contact: rodrigm200514@gmail.com
 
 ## References
 
